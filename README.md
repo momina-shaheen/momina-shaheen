@@ -106,8 +106,9 @@ I'm the kind of person who says "just one more fix" and looks up an hour later. 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=momina-shaheen&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=momina-shaheen&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=momina-shaheen&show_icons=true&theme=dark&hide_border=true&cache_seconds=86400" alt="GitHub stats" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=momina-shaheen&layout=compact&theme=dark&hide_border=true&cache_seconds=86400" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=momina-shaheen&theme=dark&hide_border=true" alt="GitHub streak" />
 
